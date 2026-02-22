@@ -1,0 +1,22 @@
+def useCalculator():
+    print("Types of Operation", "\n\n1. Add", "\n2. Subtract", "\n3. Multiply", "\n4. Divide")
+
+    operationNum = (input("\nSelect Operation (1, 2, 3, 4): "))
+    num1 = int(input("Enter the first number: "))
+    num2 = int(input("Enter the second number: "))
+
+    opNum1 = num1 + num2
+    opNum2 = num1 - num2
+    opNum3 = num1 * num2
+    opNum4 = num1 / num2
+
+    if operationNum == "1":
+        print("\nSolution: ", num1, "+", num2, "=", int(opNum1))
+    elif operationNum == "2":
+        print("\nSolution: ", num1, "-", num2, "=", int(opNum2))
+    elif operationNum == "3":
+        print("\nSolution: ", num1, "*", num2, "=", int(opNum3))
+    elif operationNum == "4":
+        print("\nSolution: ", num1, "/", num2, "=", int(opNum4))
+   
+useCalculator()
